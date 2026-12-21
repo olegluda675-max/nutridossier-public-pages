@@ -8,7 +8,7 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <meta name="theme-color" content="#0E2F23">
   <title>НутриДосье — добровольная верификация функциональных продуктов</title>
-  <meta name="description" content="НутриДосье: цифровой паспорт продукта по штрихкоду, бланки добровольной верификации и заявка юридического лица без персональных данных. Авторская разработка О. М. Омельченко.">
+  <meta name="description" content="НутриДосье — цифровой паспорт функционального продукта по штрихкоду, бланки добровольной верификации и заявка юрлица без ПДн. Разработка О. М. Омельченко.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ru_RU">
   <meta property="og:site_name" content="НутриДосье">
@@ -23,37 +23,92 @@
   <meta name="twitter:title" content="НутриДосье — добровольная верификация функциональных продуктов">
   <meta name="twitter:description" content="Цифровой паспорт продукта, бланки досье и заявка без персональных данных.">
   <meta name="twitter:image" content="https://xn--d1achthjkdi0h.xn--p1ai/og-image.png">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="fonts/Manrope-normal-400-cyrillic-xn7gYHE41ni1AdIRggOxSuXd.woff2">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="fonts/CormorantGaramond-normal-600-cyrillic-co3bmX5slCNuHLi8bLeY9MK7whWMhyjYrXtKgS4.woff2">
   <link rel="stylesheet" href="folio.css">
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "WebSite",
-        "@id": "https://xn--d1achthjkdi0h.xn--p1ai/#website",
-        "url": "https://xn--d1achthjkdi0h.xn--p1ai/",
-        "name": "НутриДосье",
-        "inLanguage": "ru",
-        "description": "Добровольная верификация функциональных свойств пищевых продуктов.",
-        "publisher": {"@id": "https://xn--d1achthjkdi0h.xn--p1ai/#author"}
-      },
-      {
-        "@type": "Person",
-        "@id": "https://xn--d1achthjkdi0h.xn--p1ai/#author",
-        "name": "Омельченко Олег Михайлович",
-        "email": "omosfpp@outlook.com"
-      },
-      {
-        "@type": "SoftwareApplication",
-        "name": "НутриДосье",
-        "applicationCategory": "BusinessApplication",
-        "operatingSystem": "Web",
-        "url": "https://xn--d1achthjkdi0h.xn--p1ai/",
-        "author": {"@id": "https://xn--d1achthjkdi0h.xn--p1ai/#author"},
-        "description": "Авторская платформа добровольной верификации функциональных продуктов. Коммерческий доступ предоставляется по короткому лицензионному договору."
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://xn--d1achthjkdi0h.xn--p1ai/#website",
+      "url": "https://xn--d1achthjkdi0h.xn--p1ai/",
+      "name": "НутриДосье",
+      "inLanguage": "ru-RU",
+      "description": "Добровольная верификация функциональных свойств пищевых продуктов.",
+      "publisher": {
+        "@id": "https://xn--d1achthjkdi0h.xn--p1ai/#author"
       }
-    ]
-  }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://xn--d1achthjkdi0h.xn--p1ai/#author",
+      "name": "Омельченко Олег Михайлович",
+      "url": "https://omoeducation.online/",
+      "email": "omosfpp@outlook.com",
+      "sameAs": [
+        "https://orcid.org/0009-0007-5850-1229",
+        "https://omoeducation.online/",
+        "https://xn--o1aaem.com/",
+        "https://omoeducation.online/sfpp/",
+        "https://xn--d1achthjkdi0h.xn--p1ai/",
+        "https://xn--80ahca2bhagjll.xn--p1ai/",
+        "https://xn--80ahaefyxhn.tech/"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://xn--d1achthjkdi0h.xn--p1ai/#app",
+      "name": "НутриДосье",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "url": "https://xn--d1achthjkdi0h.xn--p1ai/",
+      "author": {
+        "@id": "https://xn--d1achthjkdi0h.xn--p1ai/#author"
+      },
+      "description": "Авторская платформа добровольной верификации функциональных продуктов. Коммерческий доступ предоставляется по короткому лицензионному договору."
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://xn--d1achthjkdi0h.xn--p1ai/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Что проверяет НутриДосье?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Конкретное заявление о конкретной версии продукта: состав, стабильность свойства или комплект доказательств."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Сохраняется ли заявка на сервере?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет. Пакет собирается в браузере. Его можно распечатать, скопировать или открыть в почтовом клиенте."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Заменяет ли удостоверение декларацию?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет. Это дополнительный добровольный инструмент. ФСА, «Честный ЗНАК» и ТР ТС ЕАЭС остаются обязательными контурами."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Кому принадлежит НутриДосье?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Олегу Михайловичу Омельченко. Материалы депонированы в РЦИС. Ассоциация СФПП не является правообладателем платформы."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
   <script src="qr.js" defer></script>
   <script src="atlas.js" defer></script>
