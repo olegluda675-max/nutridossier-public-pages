@@ -8,12 +8,12 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <meta name="theme-color" content="#0E2F23">
   <title>НутриДосье — добровольная верификация функциональных продуктов</title>
-  <meta name="description" content="НутриДосье — цифровой паспорт функционального продукта по штрихкоду, бланки добровольной верификации и заявка юрлица без ПДн. Разработка О. М. Омельченко.">
+  <meta name="description" content="НутриДосье — цифровой паспорт функционального продукта по штрихкоду, бланки добровольной верификации и корпоративная заявка. Разработка О. М. Омельченко.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ru_RU">
   <meta property="og:site_name" content="НутриДосье">
   <meta property="og:title" content="НутриДосье — добровольная верификация функциональных продуктов">
-  <meta property="og:description" content="Паспорт продукта по EAN-13, четыре институциональных бланка и заявка без ПДн. Не заменяет ФСА, Честный ЗНАК и ТР ТС ЕАЭС.">
+  <meta property="og:description" content="Паспорт функционального продукта по штрихкоду EAN-13, четыре бланка добровольной верификации и заявка для производителей.">
   <meta property="og:url" content="https://xn--d1achthjkdi0h.xn--p1ai/">
   <meta property="og:image" content="https://xn--d1achthjkdi0h.xn--p1ai/og-image.png">
   <meta property="og:image:width" content="1200">
@@ -21,7 +21,7 @@
   <meta property="og:image:alt" content="НутриДосье — институциональная платформа добровольной верификации">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="НутриДосье — добровольная верификация функциональных продуктов">
-  <meta name="twitter:description" content="Цифровой паспорт продукта, бланки досье и заявка без персональных данных.">
+  <meta name="twitter:description" content="Цифровой паспорт функционального продукта, бланки верификации и заявка для организаций.">
   <meta name="twitter:image" content="https://xn--d1achthjkdi0h.xn--p1ai/og-image.png">
   <link rel="preload" as="font" type="font/woff2" crossorigin href="fonts/Manrope-normal-400-cyrillic-xn7gYHE41ni1AdIRggOxSuXd.woff2">
   <link rel="preload" as="font" type="font/woff2" crossorigin href="fonts/CormorantGaramond-normal-600-cyrillic-co3bmX5slCNuHLi8bLeY9MK7whWMhyjYrXtKgS4.woff2">
@@ -83,10 +83,10 @@
         },
         {
           "@type": "Question",
-          "name": "Сохраняется ли заявка на сервере?",
+          "name": "Как направить подготовленную заявку?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Нет. Пакет собирается в браузере. Его можно распечатать, скопировать или открыть в почтовом клиенте."
+            "text": "После заполнения анкеты формируется готовый пакет документов — его можно распечатать, скопировать или сразу открыть в почтовой программе для отправки."
           }
         },
         {
@@ -94,7 +94,7 @@
           "name": "Заменяет ли удостоверение декларацию?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Нет. Это дополнительный добровольный инструмент. ФСА, «Честный ЗНАК» и ТР ТС ЕАЭС остаются обязательными контурами."
+            "text": "Нет. Это дополнительный добровольный инструмент. ФСА, «Честный ЗНАК» и требования ТР ТС ЕАЭС остаются обязательными государственными процедурами."
           }
         },
         {
@@ -137,7 +137,7 @@
   <main id="main">
     <section class="hero wrap">
       <div>
-        <p class="kicker">Институциональный реестр · образец публичного контура</p>
+        <p class="kicker">Отраслевой реестр добровольной верификации</p>
         <h1>Досье продукта,<br><em>которое можно проверить.</em></h1>
         <p class="lead">НутриДосье собирает добровольную верификацию функциональных свойств: штрихкод, лабораторные показатели и четыре бланка досье. Это дополнительный инструмент, а не государственный реестр.</p>
         <div class="actions">
@@ -146,8 +146,8 @@
         </div>
       </div>
       <aside class="hero-panel" aria-label="Статус платформы">
-        <p>Публичный контур</p>
-        <strong>Шесть слоёв бланка.<br>Ноль персональных данных.</strong>
+        <p>Структура досье</p>
+        <strong>Шесть разделов паспорта.<br>Прозрачная верификация.</strong>
         <span>Гильоше · шапка · таблица · мокрая печать · отметка п. 5.23 · печать PDF</span>
       </aside>
     </section>
@@ -155,7 +155,7 @@
     <section id="lookup" class="wrap block">
       <div class="section-head">
         <div><p class="kicker">Цифровой паспорт</p><h2>Проверка по EAN-13 / GTIN</h2></div>
-        <p>Введите штрихкод, выберите учебный образец или откройте камеру. Подтверждённый код открывает паспорт. Неизвестный код открывает заявку юридического лица без персональных данных.</p>
+        <p>Введите штрихкод EAN-13, выберите образец или отсканируйте упаковку камерой. Подтверждённый код открывает паспорт продукта, а для нового товара можно сразу подготовить заявку на верификацию.</p>
       </div>
       <div class="lookup-shell">
         <div class="lookup-grid">
@@ -166,7 +166,7 @@
               <button class="button primary" type="submit">Найти паспорт</button>
             </form>
             <p id="lookup-error" role="status"></p>
-            <div class="sample-row" aria-label="Учебные образцы">
+            <div class="sample-row" aria-label="Образцы паспортов">
               <button type="button" data-sample="4607001230014"><strong>Хлебцы «Северная нива»</strong><span>4607001230014 · волокна</span></button>
               <button type="button" data-sample="4607001230021"><strong>Батончик «Полесье»</strong><span>4607001230021 · белок</span></button>
               <button type="button" data-sample="4607001230038"><strong>Хлеб «Бородино лаборатория»</strong><span>4607001230038 · волокна и B1</span></button>
@@ -178,8 +178,8 @@
             <p id="scan-note" hidden></p>
           </div>
           <div class="scan-box">
-            <p class="kicker">BarcodeDetector</p>
-            <p class="fine">Камера используется только в браузере. Кадры не отправляются на сервер. Если API недоступен, остаётся ручной ввод.</p>
+            <p class="kicker">Сканер камеры</p>
+            <p class="fine">Наведите камеру на штрихкод упаковки или введите 13 цифр вручную.</p>
             <div id="scanner" hidden>
               <video id="scan-video" playsinline muted></video>
               <button class="button minor" type="button" id="scan-stop">Остановить камеру</button>
@@ -195,7 +195,7 @@
         <p>Каждый бланк собран программно: защитная рамка, шапка, таблица реквизитов, векторная печать, отметка электронной верификации и QR-код.</p>
       </div>
       <div id="passport-empty" class="passport-shell no-print">
-        <p>Паспорт откроется после проверки штрихкода. Для знакомства с бланками выберите один из трёх учебных образцов выше.</p>
+        <p>Паспорт откроется после проверки штрихкода. Для знакомства с бланками выберите один из трёх образцов выше.</p>
       </div>
       <div id="passport-view" class="passport-shell" hidden>
         <div class="passport-top">
@@ -227,15 +227,15 @@
 
     <section id="application" class="wrap block">
       <div class="section-head no-print">
-        <div><p class="kicker">Zero-PII</p><h2>Заявка юридического лица</h2></div>
-        <p>Четыре шага собирают только сведения о продукте и организации. ФИО, телефон, паспорт и иные персональные данные физических лиц не запрашиваются.</p>
+        <div><p class="kicker">Для производителей</p><h2>Заявка юридического лица</h2></div>
+        <p>Четыре последовательных шага для подготовки корпоративной заявки: сведения о продукте, реквизиты организации и заявляемые свойства.</p>
       </div>
       <div class="app-shell">
         <div class="step-pips no-print">
           <div class="step-pip" data-step="1">1 · Штрихкод и карточка</div>
           <div class="step-pip" data-step="2">2 · Реквизиты юрлица</div>
           <div class="step-pip" data-step="3">3 · Свойства и лицензия</div>
-          <div class="step-pip" data-step="4">4 · Пакет в браузере</div>
+          <div class="step-pip" data-step="4">4 · Готовый пакет</div>
         </div>
         <div class="app-step" data-step="1">
           <label for="app-gtin">Штрихкод EAN-13 / GTIN</label>
@@ -256,7 +256,7 @@
           <input id="app-form" maxlength="120" placeholder="Например, хлебцы 150 г, порция 30 г">
         </div>
         <div class="app-step" data-step="2" hidden>
-          <p class="app-note">Обработка ограничена реквизитами юридического лица. НутриДосье не собирает персональные данные физических лиц и исходит из требований 152-ФЗ. Не указывайте ФИО сотрудников, личные телефоны и паспортные данные.</p>
+          <p class="app-note">Для подготовки заявки достаточно корпоративных реквизитов организации (ИНН, ОГРН и наименование юридического лица).</p>
           <label for="app-maker">Полное наименование юридического лица</label>
           <input id="app-maker" maxlength="180">
           <label for="app-inn">ИНН юрлица, 10 цифр</label>
@@ -276,7 +276,7 @@
           <label><input id="app-license" type="checkbox" checked> Запрашиваю короткий лицензионный договор на коммерческий доступ к НутриДосье</label>
         </div>
         <div class="app-step" data-step="4" hidden>
-          <p class="app-note">Пакет сформирован только в этом браузере. Сервер НутриДосье заявку не принимает и не хранит. Сохраните бриф, скопируйте текст или откройте почтовый клиент.</p>
+          <p class="app-note">Пакет заявки готов. Сохраните документ, скопируйте текст или откройте его в вашей почтовой программе для отправки.</p>
           <pre id="app-brief"></pre>
           <div class="actions">
             <button class="button primary" type="button" id="print-brief">Скачать / распечатать бриф в PDF</button>
@@ -364,7 +364,7 @@
         <article><p class="kicker">Состав и технология</p><h3>Лаборатория РЭУ им. Г. В. Плеханова</h3><p>Оценка состава, свойств продукта и применимости методик.</p><a href="https://www.rea.ru/structure/hs/vyisshaya-injenernaya-shkola-novyie-materialyi-i-tehnologii/podchinennie/nauchno-issledovatelskaya-laboratoriya-biotehnologii-pischevyih-sistem" rel="noreferrer">Лаборатория РЭУ</a></article>
         <article><p class="kicker">Испытания и технология</p><h3>ВГУИТ</h3><p>Проработка методик и испытаний: состав, производство и сохранение свойства.</p><a href="https://vsuet.ru/news/vguit-razvivaet-sotrudnichestvo-v-sfere-funkcionalnogo-pitaniya-i-korporativnogo-zdorovya" rel="noreferrer">Сотрудничество с ВГУИТ</a></article>
         <article><p class="kicker">Клиническая экспертиза</p><h3>РУДН и клиническая площадка</h3><p>Профильная экспертиза данных о заявленном эффекте. Исследование проводит отдельно согласованная площадка.</p><a href="https://www.rudn.ru/sveden/struct/" rel="noreferrer">Сведения о подразделениях РУДН</a></article>
-        <article><p class="kicker">Контур решения</p><h3>Экспертный контур НутриДосье</h3><p>Рассматривает комплект, область подтверждения, ограничения и срок. Коммерческий доступ оформляется отдельно.</p><a href="#license">Лицензия и границы</a></article>
+        <article><p class="kicker">Экспертиза</p><h3>Экспертная комиссия НутриДосье</h3><p>Рассматривает комплект, область подтверждения, ограничения и срок. Коммерческий доступ оформляется отдельно.</p><a href="#license">Лицензия и границы</a></article>
       </div>
     </section>
 
@@ -385,9 +385,9 @@
       <div class="demo-faq">
         <details><summary>Что проверяет НутриДосье?</summary><p>Конкретное заявление о конкретной версии продукта: состав, стабильность свойства или комплект доказательств.</p></details>
         <details><summary>Можно ли открыть паспорт по штрихкоду?</summary><p>Да. Учебные образцы открывают цифровой паспорт и четыре бланка. Неизвестный код открывает заявку юрлица.</p></details>
-        <details><summary>Какие данные нужны для заявки?</summary><p>GTIN, карточка продукта, наименование юрлица, ИНН и ОГРН, заявленные свойства. Персональные данные физлиц не запрашиваются.</p></details>
-        <details><summary>Сохраняется ли заявка на сервере?</summary><p>Нет. Пакет собирается в браузере. Его можно распечатать, скопировать или открыть в почтовом клиенте.</p></details>
-        <details><summary>Заменяет ли удостоверение декларацию?</summary><p>Нет. Это дополнительный добровольный инструмент. ФСА, «Честный ЗНАК» и ТР ТС ЕАЭС остаются обязательными контурами.</p></details>
+        <details><summary>Какие данные нужны для заявки?</summary><p>Код GTIN, карточка продукта, наименование организации, ИНН, ОГРН и перечень заявляемых свойств.</p></details>
+        <details><summary>Как направить подготовленную заявку?</summary><p>После заполнения анкеты формируется готовый пакет документов — его можно распечатать, скопировать или сразу открыть в почтовой программе для отправки.</p></details>
+        <details><summary>Заменяет ли удостоверение декларацию?</summary><p>Нет. Это дополнительный добровольный инструмент. ФСА, «Честный ЗНАК» и требования ТР ТС ЕАЭС остаются обязательными государственными процедурами.</p></details>
         <details><summary>Кому принадлежит НутриДосье?</summary><p>Олегу Михайловичу Омельченко. Материалы депонированы в РЦИС. Ассоциация СФПП не является правообладателем платформы.</p></details>
         <details><summary>Когда нужен НутриПротокол?</summary><p>Когда вывод требует данных исследований с участием людей. <a href="https://xn--o1aaem.com/nutriprotocol/#stages">Открыть НутриПротокол</a></p></details>
         <details><summary>Где сведения о депонировании?</summary><p>В РЦИС депонирована редакция материалов НутриДосье. <a href="#deposition">Открыть раздел</a></p></details>
