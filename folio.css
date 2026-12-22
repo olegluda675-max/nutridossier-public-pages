@@ -346,3 +346,16 @@ button { cursor: pointer; }
   .site-footer a{display:inline-flex;align-items:center;min-height:44px;padding:6px 4px}
   .mast nav a{font-size:0.85rem;min-height:44px}
 }
+
+/* Спокойный подвал: три строки мелким шрифтом */
+.site-footer .footer-brand { margin: 0 0 0.8rem; font-family: "Cormorant Garamond", "PT Serif", Georgia, serif; font-size: 1.35rem; font-weight: 600; color: #f6eedc; }
+.site-footer .footer-notes { display: grid; gap: 0.25rem; padding-top: 0.8rem; border-top: 1px solid #b5945b4d; font-size: 0.8125rem; line-height: 1.55; }
+.site-footer .footer-notes p { margin: 0; color: #e3d7bd; }
+.site-footer .footer-notes a { color: var(--gold-2); text-underline-offset: 2px; }
+.privacy-page { max-width: 760px; padding: 3rem 0 4rem; }
+.privacy-page h1 { margin: 0.3rem 0 1.1rem; }
+.privacy-page h2 { font-size: 1.2rem; margin: 1.6rem 0 0.5rem; }
+.privacy-page p { margin: 0 0 0.8rem; line-height: 1.65; }
+.privacy-page .back { display: inline-flex; align-items: center; min-height: 44px; }
+.privacy-page { overflow-wrap: break-word; hyphens: auto; -webkit-hyphens: auto; }
+@media (max-width: 480px) { .privacy-page h1 { font-size: 2rem; line-height: 1.15; } }
