@@ -114,6 +114,7 @@
   <script src="atlas.js" defer></script>
   <script src="dossier.js" defer></script>
   <script src="route-hero.js" defer></script>
+  <script src="folio-route.js" defer></script>
   <meta name="google-site-verification" content="TkCpo9vc_Jt80vBXACsoS3XVpj-DtcRtjO1hB2m6maw">
 </head>
 <body>
@@ -245,6 +246,31 @@
     <section id="passport" class="wrap block">
       <div class="section-head no-print">
         <div><p class="kicker">Досье продукта</p><h2>Паспорт и папка из четырёх бланков</h2></div>
+        <aside class="folio-route" aria-label="Путь к бланкам досье">
+          <p class="folio-route-label">Путь к бланкам</p>
+          <ol class="folio-route-list">
+            <li class="folio-step">
+              <div class="folio-step-head"><span class="folio-dot" aria-hidden="true">01</span><button class="folio-toggle" type="button" aria-expanded="false" aria-controls="folio-detail-1" aria-label="Раскрыть: Штрихкод"></button></div>
+              <span class="folio-step-name">Штрихкод</span>
+            </li>
+            <li class="folio-step">
+              <div class="folio-step-head"><span class="folio-dot" aria-hidden="true">02</span><button class="folio-toggle" type="button" aria-expanded="false" aria-controls="folio-detail-2" aria-label="Раскрыть: Образец"></button></div>
+              <span class="folio-step-name">Образец</span>
+            </li>
+            <li class="folio-step">
+              <div class="folio-step-head"><span class="folio-dot" aria-hidden="true">03</span><button class="folio-toggle" type="button" aria-expanded="false" aria-controls="folio-detail-3" aria-label="Раскрыть: Паспорт"></button></div>
+              <span class="folio-step-name">Паспорт</span>
+            </li>
+            <li class="folio-step">
+              <div class="folio-step-head"><span class="folio-dot" aria-hidden="true">04</span><button class="folio-toggle" type="button" aria-expanded="false" aria-controls="folio-detail-4" aria-label="Раскрыть: Бланки"></button></div>
+              <span class="folio-step-name">Бланки</span>
+            </li>
+          </ol>
+          <div class="folio-detail" id="folio-detail-1" hidden><p>Проверка кода на упаковке открывает паспорт нужной версии продукта.</p><a href="#lookup">Перейти к проверке штрихкода</a></div>
+          <div class="folio-detail" id="folio-detail-2" hidden><p>Учебный образец показывает, как выглядит готовый паспорт и как устроена папка бланков.</p><a href="#products">Перейти к образцам</a></div>
+          <div class="folio-detail" id="folio-detail-3" hidden><p>Паспорт связывает лабораторные показатели, заявленные свойства и статус добровольной верификации одной версии продукта.</p></div>
+          <div class="folio-detail" id="folio-detail-4" hidden><p>Нужный бланк выбирают вкладкой папки, затем его можно распечатать или сохранить в PDF.</p></div>
+        </aside>
       </div>
       <div id="passport-empty" class="passport-shell no-print">
         <p>Паспорт откроется после проверки штрихкода. Для знакомства с бланками выберите один из трёх образцов выше.</p>

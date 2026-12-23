@@ -405,3 +405,75 @@ button { cursor: pointer; }
 .route-detail p { margin: 0.55rem 0 0.45rem; color: #e8dcc2 !important; font-size: 0.92rem !important; letter-spacing: 0 !important; text-transform: none !important; line-height: 1.5; }
 .route-detail a { color: #f1e3c2; font-size: 0.88rem; text-decoration: underline; text-underline-offset: 3px; display: inline-flex; align-items: center; min-height: 32px; }
 @media (prefers-reduced-motion: reduce) { .route-toggle::before, .route-toggle::after { transition: none; } }
+
+/* Путь к бланкам рядом с заголовком паспорта */
+#passport .section-head { align-items: center; }
+.folio-route {
+  position: relative; background: radial-gradient(120% 140% at 100% 0%, #1b4a37 0%, #0e2f23 48%, #0a241b 100%);
+  color: #f6eedc; border: 1px solid #b5945b88; padding: 0.95rem 1.1rem 1rem;
+  box-shadow: 0 18px 40px #0e2f2322, inset 0 1px 0 #ffffff12;
+}
+.folio-route::before { content: ""; position: absolute; inset: 6px; border: 1px solid #b5945b4d; pointer-events: none; }
+.folio-route-label { margin: 0 0 0.55rem; color: #e4d3ae; font: 600 0.74rem/1.2 var(--sans); letter-spacing: 0.14em; text-transform: uppercase; position: relative; }
+.folio-route-list { list-style: none; margin: 0; padding: 0; position: relative; display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.5rem 0.4rem; }
+.folio-route-list::before {
+  content: ""; position: absolute; left: 8%; right: 8%; top: 21px; height: 1px;
+  background: linear-gradient(90deg, #b5945b00, #d4bc8a 14%, #d4bc8a 86%, #b5945b00);
+}
+.folio-step { position: relative; display: grid; justify-items: center; min-width: 0; text-align: center; gap: 0.4rem; }
+.folio-step-head { display: flex; flex-direction: column; align-items: center; gap: 0.35rem; position: relative; z-index: 1; }
+.folio-dot {
+  width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center;
+  font: 600 0.8rem/1 var(--sans); letter-spacing: 0.04em; color: #f1e3c2;
+  background: radial-gradient(circle at 35% 30%, #1f4d3a, #0a261c 75%);
+  border: 1px solid #d4bc8a; box-shadow: 0 0 0 4px #0e2f23, 0 0 0 5px #b5945b55;
+}
+.folio-step.is-open .folio-dot { background: radial-gradient(circle at 35% 30%, #d4bc8a, #9c7a43 80%); color: #0e2f23; }
+.folio-step-name { overflow-wrap: normal; word-break: normal; hyphens: manual; font: 600 1.08rem/1.1 var(--serif); color: #f6eedc; }
+.folio-toggle {
+  width: 36px; height: 36px; border-radius: 50%; cursor: pointer; position: relative;
+  border: 1px solid #d4bc8a99; background: #0b2a1f;
+}
+.folio-toggle::before, .folio-toggle::after {
+  content: ""; position: absolute; left: 50%; top: 50%; background: #f1e3c2; transform: translate(-50%, -50%); transition: transform 0.2s ease;
+}
+.folio-toggle::before { width: 11px; height: 1.5px; }
+.folio-toggle::after { width: 1.5px; height: 11px; }
+.folio-toggle[aria-expanded="true"] { background: #163d2e; border-color: #d4bc8a; }
+.folio-toggle[aria-expanded="true"]::after { transform: translate(-50%, -50%) scaleY(0); }
+.folio-toggle:hover { background: #163d2e; }
+.folio-toggle:focus-visible { outline: 2px solid #f1e3c2; outline-offset: 2px; }
+.folio-detail {
+  grid-column: 1 / -1; position: relative; text-align: left; margin-top: 0.35rem;
+  border-top: 1px solid #b5945b40; padding: 0.55rem 0.2rem 0;
+}
+.folio-step:has(.folio-detail:not([hidden])) { grid-column: 1 / -1; }
+.folio-detail p { margin: 0 0 0.3rem; color: #e8dcc2; font-size: 0.92rem; line-height: 1.5; }
+.folio-detail a { color: #f1e3c2; font-size: 0.88rem; text-decoration: underline; text-underline-offset: 3px; display: inline-flex; align-items: center; min-height: 32px; }
+@media (prefers-reduced-motion: reduce) { .folio-toggle::before, .folio-toggle::after { transition: none; } }
+@media (max-width: 900px) {
+  .folio-route { margin-top: 0.4rem; }
+}
+@media (max-width: 560px) {
+  .folio-route-list { grid-template-columns: 1fr; gap: 0.5rem; }
+  .folio-route-list::before { left: 20px; right: auto; top: 22px; bottom: 22px; width: 1px; height: auto; background: linear-gradient(180deg, #b5945b00, #d4bc8a 12%, #d4bc8a 88%, #b5945b00); }
+  .folio-step { grid-template-columns: 42px 1fr auto; align-items: center; justify-items: start; text-align: left; gap: 0.75rem; border: 1px solid #b5945b4d; background: linear-gradient(135deg, #ffffff0d, #ffffff03); padding: 0.35rem 0.5rem 0.35rem 0; }
+  .folio-step.is-open { border-color: #d4bc8a99; }
+  .folio-step-head { display: contents; }
+  .folio-step-name { order: 1; }
+  .folio-toggle { order: 2; }
+  .folio-dot { margin-left: -1px; }
+  .folio-step-name { font-size: 1.15rem; overflow-wrap: normal; }
+  .folio-toggle { width: 40px; height: 40px; }
+}
+
+/* Вертикальный маршрут на всех экранах: подписи не накладываются */
+.folio-route-list { grid-template-columns: 1fr; gap: 0.5rem; }
+.folio-route-list::before { left: 20px; right: auto; top: 22px; bottom: 22px; width: 1px; height: auto; background: linear-gradient(180deg, #b5945b00, #d4bc8a 12%, #d4bc8a 88%, #b5945b00); }
+.folio-step { grid-template-columns: 42px 1fr auto; align-items: center; justify-items: start; text-align: left; gap: 0.75rem; border: 1px solid #b5945b4d; background: linear-gradient(135deg, #ffffff0d, #ffffff03); padding: 0.3rem 0.5rem 0.3rem 0; }
+.folio-step.is-open { border-color: #d4bc8a99; background: linear-gradient(135deg, #ffffff14, #b5945b14); }
+.folio-step-head { display: contents; }
+.folio-dot { margin-left: -1px; }
+.folio-step-name { order: 1; font-size: 1.18rem; }
+.folio-toggle { order: 2; width: 40px; height: 40px; }
+#passport .section-head { align-items: start; }
