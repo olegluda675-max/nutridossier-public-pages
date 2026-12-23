@@ -113,6 +113,7 @@
   <script src="qr.js" defer></script>
   <script src="atlas.js" defer></script>
   <script src="dossier.js" defer></script>
+  <script src="route-hero.js" defer></script>
   <meta name="google-site-verification" content="TkCpo9vc_Jt80vBXACsoS3XVpj-DtcRtjO1hB2m6maw">
 </head>
 <body>
@@ -144,9 +145,63 @@
           <a class="button minor" href="#application">Подать продукт на верификацию</a>
         </div>
       </div>
-      <aside class="hero-panel" aria-label="Статус платформы">
+      <aside class="hero-panel" aria-label="Структура досье">
         <p>Структура досье</p>
         <strong>Паспорт продукта.</strong>
+        <ol class="route-map-mini" aria-label="Маршрут досье">
+          <li class="route-node">
+            <span class="route-dot" aria-hidden="true">01</span>
+            <div class="route-body">
+              <div class="route-row">
+                <span class="route-name">Штрихкод<small>EAN-13 / GTIN</small></span>
+                <button class="route-toggle" type="button" aria-expanded="false" aria-controls="route-detail-1" aria-label="Раскрыть: Штрихкод"></button>
+              </div>
+              <div class="route-detail" id="route-detail-1" hidden>
+                <p>По коду на упаковке открывается паспорт конкретной версии продукта. Если записи ещё нет, можно сразу подготовить заявку.</p>
+                <a href="#lookup">Перейти к проверке штрихкода</a>
+              </div>
+            </div>
+          </li>
+          <li class="route-node">
+            <span class="route-dot" aria-hidden="true">02</span>
+            <div class="route-body">
+              <div class="route-row">
+                <span class="route-name">Паспорт продукта<small>Показатели и заявление</small></span>
+                <button class="route-toggle" type="button" aria-expanded="false" aria-controls="route-detail-2" aria-label="Раскрыть: Паспорт продукта"></button>
+              </div>
+              <div class="route-detail" id="route-detail-2" hidden>
+                <p>В паспорте собраны лабораторные показатели версии и партии, заявленные свойства и статус добровольной верификации.</p>
+                <a href="#passport">Перейти к паспорту</a>
+              </div>
+            </div>
+          </li>
+          <li class="route-node">
+            <span class="route-dot" aria-hidden="true">03</span>
+            <div class="route-body">
+              <div class="route-row">
+                <span class="route-name">Досье продукта<small>Бланки проверки</small></span>
+                <button class="route-toggle" type="button" aria-expanded="false" aria-controls="route-detail-3" aria-label="Раскрыть: Досье продукта"></button>
+              </div>
+              <div class="route-detail" id="route-detail-3" hidden>
+                <p>Досье ведёт от заявления к основанию: версия рецептуры, проба, метод и результат связаны с одним продуктом.</p>
+                <a href="#route-map">Перейти к маршруту проверки</a>
+              </div>
+            </div>
+          </li>
+          <li class="route-node">
+            <span class="route-dot" aria-hidden="true">04</span>
+            <div class="route-body">
+              <div class="route-row">
+                <span class="route-name">Решение<small>Запись в реестре</small></span>
+                <button class="route-toggle" type="button" aria-expanded="false" aria-controls="route-detail-4" aria-label="Раскрыть: Решение"></button>
+              </div>
+              <div class="route-detail" id="route-detail-4" hidden>
+                <p>Итог фиксирует, что подтверждено и с какими ограничениями. Для нового продукта организация подаёт корпоративную заявку.</p>
+                <a href="#application">Перейти к заявке</a>
+              </div>
+            </div>
+          </li>
+        </ol>
       </aside>
     </section>
 
