@@ -112,7 +112,7 @@
   </script>
   <script src="qr.js" defer></script>
   <script src="atlas.js" defer></script>
-  <script src="dossier.js" defer></script>
+  <script src="dossier.js?v=20261230-demo1" defer></script>
   <script src="route-hero.js" defer></script>
   <script src="folio-route.js" defer></script>
   <meta name="google-site-verification" content="TkCpo9vc_Jt80vBXACsoS3XVpj-DtcRtjO1hB2m6maw">
@@ -209,7 +209,7 @@
     <section id="lookup" class="wrap block">
       <div class="section-head">
         <div><p class="kicker">Цифровой паспорт</p><h2>Проверка по EAN-13 / GTIN</h2></div>
-        <p>Введите штрихкод EAN-13, выберите образец или отсканируйте упаковку камерой. Подтверждённый код открывает паспорт продукта, а для нового товара можно сразу подготовить заявку на верификацию.</p>
+        <p>Введите штрихкод EAN-13, выберите образец или отсканируйте упаковку камерой. Код, найденный в открытом каталоге, открывает запись. Сейчас доступны учебные образцы; отсутствие записи не свидетельствует о качестве или статусе верификации товара. Производитель может отдельно подготовить заявку.</p>
       </div>
       <div class="lookup-shell">
         <div class="lookup-grid">
@@ -266,20 +266,21 @@
               <span class="folio-step-name">Бланки</span>
             </li>
           </ol>
-          <div class="folio-detail" id="folio-detail-1" hidden><p>Проверка кода на упаковке открывает паспорт нужной версии продукта.</p><a href="#lookup">Перейти к проверке штрихкода</a></div>
+          <div class="folio-detail" id="folio-detail-1" hidden><p>По штрихкоду открывается запись, если она есть в открытом каталоге.</p><a href="#lookup">Перейти к проверке штрихкода</a></div>
           <div class="folio-detail" id="folio-detail-2" hidden><p>Учебный образец показывает, как выглядит готовый паспорт и как устроена папка бланков.</p><a href="#products">Перейти к образцам</a></div>
-          <div class="folio-detail" id="folio-detail-3" hidden><p>Паспорт связывает лабораторные показатели, заявленные свойства и статус добровольной верификации одной версии продукта.</p></div>
+          <div class="folio-detail" id="folio-detail-3" hidden><p>Учебный паспорт показывает структуру сведений об одной версии продукта; условные показатели не подтверждают верификацию.</p></div>
           <div class="folio-detail" id="folio-detail-4" hidden><p>Нужный бланк выбирают вкладкой папки, затем его можно распечатать или сохранить в PDF.</p></div>
         </aside>
       </div>
       <div id="passport-empty" class="passport-shell no-print">
-        <p>Паспорт откроется после проверки штрихкода. Для знакомства с бланками выберите один из трёх образцов выше.</p>
+        <p id="passport-empty-message" role="status">Паспорт откроется, если запись найдена в открытом каталоге. Для знакомства с бланками выберите учебный образец выше.</p>
       </div>
       <div id="passport-view" class="passport-shell" hidden>
         <div class="passport-top">
           <div>
-            <span class="badge" id="passport-status">Добровольная верификация подтверждена</span>
+            <span class="badge" id="passport-status">Учебный образец · демонстрация статуса</span>
             <h3 id="passport-name"></h3>
+            <p class="fine">Учебная запись и условные показатели. Не подтверждают свойства, качество или безопасность продукта.</p>
             <p id="passport-meta"></p>
             <p class="fine">GTIN <span id="passport-gtin"></span> · <span id="passport-batch"></span></p>
             <ul class="claim-list" id="passport-claims"></ul>
@@ -293,7 +294,8 @@
         <div class="folder">
           <div class="folder-tabs no-print" id="folder-tabs" role="tablist" aria-label="Бланки досье"></div>
           <div class="actions no-print">
-            <button class="button primary" type="button" id="print-doc">Печать / сохранить PDF</button>
+            <button class="button primary" type="button" id="print-doc">Печать / сохранить PDF учебного бланка</button>
+            <a class="button minor" id="consumer-passport" href="https://xn--80ahca2bhagjll.xn--p1ai/" rel="noreferrer">Потребительская учебная карточка по тому же GTIN</a>
           </div>
           <div class="sheet-stage">
             <article class="gost-sheet" id="dossier-sheet" aria-label="Бланк досье"></article>
